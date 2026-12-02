@@ -17,7 +17,7 @@ source:
   sha256: 262f786a73c0236b3485ad4127c2161bc76c50a78911a22c96b165f8863c8421
 
 build:
-  number: 0
+  number: 1
   # Build uses pep517 with a custom backend
   # console_scripts entrypoints aren't used, so this can't be noarch
   script:
@@ -43,7 +43,7 @@ requirements:
         - awscrt ==0.38.1
         - python-dateutil >=2.1,<=2.9.0
         - jmespath >=0.7.1,<1.1.0
-        - urllib3 >=1.25.4,<=2.6.3
+        - urllib3 >=1.25.4,<3
         - wcwidth <0.3.0
 
   host:
