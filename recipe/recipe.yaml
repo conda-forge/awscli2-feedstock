@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: awscli
-  version: "2.43.2"
+  version: "2.43.4"
   # grayskull gets confused by the underscores used upstream
   ruamel_yaml: ruamel.yaml
   ruamel_yaml_clib: ruamel.yaml.clib
@@ -14,7 +14,7 @@ package:
 # v2 is not on PyPI https://github.com/aws/aws-cli/issues/6785
 source:
   url: https://github.com/aws/aws-cli/archive/${{ version }}.tar.gz
-  sha256: 4b0474c71e24550ddb224391ec675be3bdaaf1ca1b60650f691caf6111ed0785
+  sha256: 21a72e269c8f5d7d590cb6bb143d394172b4bd113452406a4a894b3c07a855a5
 
 build:
   number: 0
