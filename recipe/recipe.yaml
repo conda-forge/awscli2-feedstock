@@ -17,7 +17,7 @@ source:
   sha256: c9ad35f5e2f214c5025011d274683ff483243359544c7708f41b40ab8604a4da
 
 build:
-  number: 0
+  number: 1
   # Build uses pep517 with a custom backend
   # console_scripts entrypoints aren't used, so this can't be noarch
   script:
